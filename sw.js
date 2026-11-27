@@ -1,9 +1,10 @@
 /* CivilVerify service worker: offline start for the app shell, cached CDN libraries and fonts. */
-const VER = 'cv-v5';
+const VER = 'cv-v17';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'model/honeycomb.tflite', 'model/model_card.json', 'model/defects.tflite', 'model/defects_card.json'];
 const CDN = [
   'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',
   'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js',
+  'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js',
   'https://fonts.googleapis.com/css2?family=DotGothic16&family=Space+Mono:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Kannada:wght@400;700&family=Noto+Sans+Telugu:wght@400;700&family=Noto+Sans+Tamil:wght@400;700&display=swap'
 ];
 self.addEventListener('install', e => {
